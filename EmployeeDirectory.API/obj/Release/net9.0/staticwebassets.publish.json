@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "mdGPyzbexeVGh4ntlJtS/arCAvaiWu+wl6X5CyKR0NA=",
+  "Source": "EmployeeDirectory.API",
+  "BasePath": "_content/EmployeeDirectory.API",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
